@@ -66,6 +66,6 @@ Javascript/Node.js based `Busware CUL USB / culfw` adapter
 
 ## License
 
-Copyright (c) 2014-2026 hobbyquaker
+Copyright (c) 2014-2027 hobbyquaker
 
 [Licensed under GPLv2](LICENSE)
